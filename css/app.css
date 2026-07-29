@@ -1,0 +1,40 @@
+*{box-sizing:border-box}
+:root{color-scheme:dark;--bg:#101214;--card:#1b2026;--card2:#232a32;--text:#f5f7fa;--muted:#b8c0ca;--green:#7bc043;--blue:#6aa8ff;--yellow:#e0c23b;--orange:#ff9b45}
+html{background:var(--bg)}
+body{margin:0;background:linear-gradient(180deg,#14181d 0,var(--bg) 260px);color:var(--text);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;min-height:100vh}
+button,select{font:inherit}
+.app,.prepare-view{max-width:460px;margin:auto;padding:18px 18px calc(24px + env(safe-area-inset-bottom))}
+.hero{text-align:center;padding:8px 0 4px}
+.eyebrow{margin:0 0 5px;color:#9fb1c5;font-size:12px!important;font-weight:800;letter-spacing:.14em}
+h1{margin:0;font-size:32px;line-height:1.05}
+.week-title{margin:9px 0 0;font-size:18px;color:#dbe5ef;font-weight:600}
+.card{background:linear-gradient(145deg,#1e242b,#191e24);border-radius:18px;padding:10px 16px 16px;margin:12px 0;border-left:6px solid var(--blue);box-shadow:0 5px 14px rgba(0,0,0,.27);border-top:1px solid rgba(255,255,255,.045)}
+.phase{border-left-color:#58c472}.nutrition{border-left-color:var(--yellow)}.technique{border-left-color:var(--orange)}
+h2{margin:0 0 10px;font-size:16px;letter-spacing:.04em}
+label,.label{display:block;color:var(--muted);margin-bottom:8px;font-size:17px}
+.selectors{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+select{width:100%;padding:13px 12px;border:1px solid #39434e;border-radius:12px;background:#2a313b;color:#fff;font-size:17px;font-weight:700}
+.phase-name{display:block;text-align:center;font-size:21px;margin:2px 0 14px}
+.center{text-align:center;font-size:17px}
+p{font-size:18px;line-height:1.38;margin:5px 0}
+.metrics{display:grid;grid-template-columns:1fr 1fr;gap:14px 10px}
+.metrics>div{text-align:center;background:rgba(255,255,255,.035);border-radius:13px;padding:10px 6px}
+.metrics .label{margin-bottom:8px}
+.metrics strong{display:block;font-size:21px;line-height:1.15}
+.distance{text-align:center;color:#d6e1ec;margin-top:13px;font-size:16px}
+.primary{width:100%;padding:18px;border:0;border-radius:16px;background:linear-gradient(180deg,#8ad24d,#71b83a);color:#101410;font-size:18px;font-weight:850;letter-spacing:.02em;box-shadow:0 5px 14px rgba(70,130,30,.3)}
+.primary:active{transform:translateY(1px)}
+.install-hint{text-align:center;color:var(--muted);font-size:14px}
+.prepare-view{min-height:100vh}
+.prepare-header{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+.prepare-header h1{font-size:23px}
+.back{width:48px;height:48px;border:0;border-radius:14px;background:#252d36;color:#fff;font-size:36px;line-height:1}
+.prepare-summary{display:flex;justify-content:space-between;align-items:center;background:#1b2026;border-radius:14px;padding:14px 16px;margin:12px 0}
+.phase-list{display:grid;gap:10px;margin:12px 0 18px}
+.phase-row{display:grid;grid-template-columns:38px 1fr auto;gap:11px;align-items:center;background:var(--card);border-radius:15px;padding:13px;border-left:5px solid var(--zone,#64748b)}
+.phase-index{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#2b343e;font-weight:800}
+.phase-row h3{font-size:17px;margin:0 0 4px}.phase-row p{font-size:14px;color:var(--muted);margin:0}
+.phase-time{text-align:right;font-size:16px;font-weight:800}
+.disabled{opacity:.55;box-shadow:none}
+[hidden]{display:none!important}
+@media (min-width:700px){.app,.prepare-view{padding-top:30px}}

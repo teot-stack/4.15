@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#101214">
+  <meta name="description" content="Entrenador MTB para el camino al Desafío Río Pinto 2027">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./assets/icons/icon-192.png">
+  <link rel="stylesheet" href="./css/app.css">
+  <title>Río Pinto Coach</title>
+</head>
+<body>
+  <main class="app" id="homeView">
+    <header class="hero">
+      <p class="eyebrow">CAMINO AL DESAFÍO 2027</p>
+      <h1>RÍO PINTO COACH</h1>
+      <p id="weekTitle" class="week-title"></p>
+    </header>
+
+    <section class="card selectors" aria-label="Selección de entrenamiento">
+      <div>
+        <label for="weekSelect">Semana</label>
+        <select id="weekSelect"></select>
+      </div>
+      <div>
+        <label for="daySelect">Día</label>
+        <select id="daySelect"></select>
+      </div>
+    </section>
+
+    <section class="card phase">
+      <h2>FASE DEL PLAN</h2>
+      <strong id="phaseName" class="phase-name"></strong>
+      <span class="label">Objetivo</span>
+      <p id="phaseObjective" class="center"></p>
+    </section>
+
+    <section class="card objective">
+      <h2>OBJETIVO DEL ENTRENAMIENTO</h2>
+      <div class="metrics">
+        <div><span class="label">Duración</span><strong id="duration"></strong></div>
+        <div><span class="label">Zona</span><strong id="zone"></strong></div>
+        <div><span class="label">Cadencia</span><strong id="cadence"></strong></div>
+        <div><span class="label">Tipo</span><strong id="type"></strong></div>
+      </div>
+      <p id="distance" class="distance"></p>
+    </section>
+
+    <section class="card nutrition">
+      <h2>NUTRICIÓN</h2>
+      <p id="nutrition"></p>
+    </section>
+
+    <section class="card technique">
+      <h2>TÉCNICA</h2>
+      <p id="technique"></p>
+    </section>
+
+    <button id="prepareButton" class="primary">PREPARAR ENTRENAMIENTO</button>
+    <p id="installHint" class="install-hint" hidden>Instalable desde el menú del navegador.</p>
+  </main>
+
+  <section class="prepare-view" id="prepareView" hidden>
+    <header class="prepare-header">
+      <button id="backButton" class="back" aria-label="Volver">‹</button>
+      <div>
+        <p class="eyebrow">PREPARAR</p>
+        <h1 id="prepareTitle"></h1>
+      </div>
+    </header>
+    <div class="prepare-summary">
+      <span id="prepareWeek"></span>
+      <strong id="prepareDuration"></strong>
+    </div>
+    <section class="phase-list" id="phaseList"></section>
+    <button class="primary disabled" disabled>INICIAR — PRÓXIMA BUILD</button>
+  </section>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>
